@@ -9,7 +9,7 @@ without needing a plugin.
 
 ## Installation
 
-There is no installation. tzt is a single file bash script. Just put it
+There is no installation. tst is a single file bash script. Just put it
 somewhere in your PATH. A common place is `$PREFIX/bin/` or if you've added it
 to your PATH `~/.local/bin/`.
 
