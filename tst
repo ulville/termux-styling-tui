@@ -256,7 +256,9 @@ install_asset() {
             fi
 
             local nf
-            nf="$(tar -tf "$filepath" | grep -iE '\.(ttf|otf)$' | fzf --border)"
+            nf="$(
+                tar -tf "$filepath" | grep -iE '\.(ttf|otf)$' | fzf --border
+                )" || exit $?
             echo "Extracting [$nf]"
             tar -xvf "$filepath" -C "$CACHE_DIR" "$nf"
             filepath="$CACHE_DIR/$nf"
